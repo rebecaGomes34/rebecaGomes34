@@ -32,7 +32,7 @@ Gosto de explorar diferentes tecnologias, desenvolver aplicações Web e Mobile 
 </p>
 
 <p align="center">
-☕ Java &nbsp; • &nbsp; 🟣 Kotlin &nbsp; • &nbsp; 🟨 JavaScript &nbsp; • &nbsp; 🐍 Python &nbsp; • &nbsp; C &nbsp; • &nbsp; C++ &nbsp; • &nbsp; C#
+ Java &nbsp; • &nbsp;  Kotlin &nbsp; • &nbsp;  JavaScript &nbsp; • &nbsp;  Python &nbsp; • &nbsp; C &nbsp; • &nbsp; C++ &nbsp; • &nbsp; C#
 </p>
 
 ---
@@ -81,16 +81,6 @@ A aplicação permite acompanhar a previsão de chegada dos ônibus, visualizar 
 
 <br><br>
 
-### ✨ Aura
-
-Projeto acadêmico de desenvolvimento de uma aplicação que integra APIs culturais para explorar obras de arte e conteúdos musicais.
-
-💻 **Minha contribuição:** desenvolvimento da aplicação e integração de APIs.
-
-**APIs:** The Metropolitan Museum of Art e API de música.
-
-<br><br>
-
 ### 💈 Hasty Barber
 
 Projeto acadêmico desenvolvido em equipe para uma solução de gerenciamento de barbearia.
@@ -107,7 +97,7 @@ Projeto acadêmico desenvolvido em equipe para uma solução de gerenciamento de
 
 Projeto acadêmico desenvolvido em equipe para uma aplicação de e-commerce.
 
-💻 **Minha contribuição:** participação em diferentes etapas do desenvolvimento (Front-end, Back-end e banco de dados), incluindo integração com API de pagamento.
+💻 **Minha contribuição:** participação em diferentes etapas do desenvolvimento (Front-end, Back-end e banco de dados).
 
 <a href="https://github.com/Mateus-SR/La-Casa-De-Sacola">
 <img src="https://img.shields.io/badge/Ver%20projeto-C89F9C?style=for-the-badge&logo=github&logoColor=white" />
