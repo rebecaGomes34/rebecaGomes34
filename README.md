@@ -49,7 +49,7 @@ Gosto de explorar diferentes tecnologias, desenvolver aplicações Web e Mobile 
 
 **Banco de dados:** MySQL, PostgreSQL e MongoDB
 
-**Ferramentas:** Git, GitHub, VS Code e Visual Studio
+**Ferramentas:** Git, GitHub, VS Code, Visual Studio e Android Studio
 
 </p>
 
